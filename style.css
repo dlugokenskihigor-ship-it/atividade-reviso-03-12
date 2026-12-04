@@ -1,0 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+.header nav {
+    display: flex;
+    gap: 30px;
+}
+
+#palestrantes img {
+    display: flex;
+    gap: 30px;
+    width: 100% ;
+    max-width: 300px;
+    height: auto;
+}
