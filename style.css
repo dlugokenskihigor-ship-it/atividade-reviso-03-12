@@ -1,6 +1,7 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 
@@ -9,10 +10,27 @@
     gap: 30px;
 }
 
+header a {
+    text-decoration: none;
+}
+
 #palestrantes img {
     display: flex;
     gap: 30px;
     width: 100% ;
     max-width: 300px;
     height: auto;
+    border: 1px solid #DCE3EA;
+    border-radius: 10px;
+    padding-auto: 20px;
 }
+
+
+#programacao{
+    display: flex;
+    border: 1px solid #DCE3EA;
+    padding-bottom: 20px;
+    border-radius: 10px;
+}
+
+
